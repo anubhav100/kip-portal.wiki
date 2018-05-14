@@ -17,6 +17,7 @@ Here, Category is of type `Enum` so that we can limit the category type from the
 
 ### **Category** is as follow:-
 `object Category extends Enumeration {`
+
   `type Category = Value`
   `val Root, Admin, Trainer, Trainee = Value`
 `}`
