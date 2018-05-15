@@ -1,4 +1,4 @@
-### There are their methods in User table:-
+### There are some methods in User table:-
  ` def createUser(userInfo: UserInfo): Future[ResultSet]`
 
   `def getUserByEmail(email: String): Future[UserInfo]`
